@@ -1,0 +1,6 @@
+{
+  "name": "Sapheira",
+  "description": "Sapheira — Rare blue sapphires, yours. Four-section interactive sapphire ring journey.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
